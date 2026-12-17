@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Aurithri Paul Tithi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="index.html">AP<span>.</span></a><p class="header-note">LET'S CONNECT</p></header>
+  <nav class="nav">
+    <a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a class="active" href="contact.html">Contact</a>
+  </nav>
+  <main class="page-main">
+    <section class="page-heading"><p class="eyebrow">SAY HELLO</p><h1>Get in <span>touch.</span></h1><p>Have a question, an idea, or just want to connect? Send a message below.</p></section>
+    <section class="panel">
+      <p class="eyebrow">CONTACT DETAILS</p>
+      <h2>Find me online</h2>
+      <div class="details">
+        <div><dt>Email</dt><dd><a href="mailto:aurithripaultithi@gmail.com">aurithripaultithi@gmail.com</a></dd></div>
+        <div><dt>GitHub</dt><dd><a href="https://github.com/AurithriPaulTithi" target="_blank" rel="noopener">github.com/AurithriPaulTithi</a></dd></div>
+        <div><dt>Location</dt><dd>Sylhet, Bangladesh</dd></div>
+      </div>
+    </section>
+    <section class="panel form-panel">
+      <form id="contactForm">
+        <div class="form-grid">
+          <div class="field"><label for="name">Your name</label><input type="text" id="name" name="name" placeholder="Enter your name" required></div>
+          <div class="field"><label for="email">Email address</label><input type="email" id="email" name="email" placeholder="name@example.com" required></div>
+        </div>
+        <div class="field"><label for="message">Message or feedback</label><textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea></div>
+        <fieldset><legend>Choose your interests</legend><div class="choice-row">
+          <label class="choice"><input type="checkbox" name="interest" value="Web Design"> Web Design</label>
+          <label class="choice"><input type="checkbox" name="interest" value="Programming"> Programming</label>
+          <label class="choice"><input type="checkbox" name="interest" value="Database"> Database</label>
+        </div></fieldset>
+        <fieldset><legend>Preferred contact method</legend><div class="choice-row">
+          <label class="choice"><input type="radio" name="contactMethod" value="Email" required> Email</label>
+          <label class="choice"><input type="radio" name="contactMethod" value="Phone"> Phone</label>
+        </div></fieldset>
+        <div class="field"><label for="department">Department / course</label><select id="department" name="department" required><option value="">Choose an option</option><option>Computer Science and Engineering</option><option>Electrical and Electronic Engineering</option><option>Business Administration</option><option>English</option></select></div>
+        <div class="form-actions"><button class="button" type="submit">Submit message ↗</button><button class="button button-light" type="reset">Reset form</button><button class="button button-outline" type="button" id="alertButton">Alert button</button></div>
+        <p class="form-note">This is a demonstration form for the assignment. It does not send or store messages.</p>
+      </form>
+    </section>
+  </main>
+  <footer><span>© 2026 Aurithri Paul Tithi. All rights reserved.</span><span>Designed with curiosity.</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
